@@ -1,0 +1,19 @@
+{
+  "name": "my-cli-tool",
+  "version": "0.1.0",
+  "description": "A simple command line tool.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "my-cli-tool": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["cli"],
+  "license": "MIT"
+}
